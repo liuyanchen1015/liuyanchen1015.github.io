@@ -1,14 +1,14 @@
 # Citation counts shown as badges next to each publication.
 # Synced from Google Scholar via SerpApi by bin/sync_citations.py
 # (weekly, see .github/workflows/citations.yml). Do not edit by hand.
-updated: 2026-11-30
-total: 451
+updated: 2026-12-07
+total: 463
 h_index: 7
 counts:
   "2611.32199": 0 # Steerable by Design (Preprint 2026)
-  "2409.00138": 279 # PrivacyLens (NeurIPS 2024)
+  "2409.00138": 289 # PrivacyLens (NeurIPS 2024)
   "2311.09630": 13 # Decoding Susceptibility (EMNLP 2024)
-  "2310.14607": 65 # Confronting LLMs with Traditional ML (NAACL 2024)
+  "2310.14607": 67 # Confronting LLMs with Traditional ML (NAACL 2024)
   "2305.13406": 24 # DADA (EMNLP 2023)
   "2311.00915": 27 # Task-Agnostic Low-Rank Adapters for Unse (EMNLP 2023)
   "2302.14413": 5 # SMoA (ACLW 2023)
