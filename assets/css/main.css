@@ -216,10 +216,10 @@ body.sticky-bottom-footer {
 /* The citing venue's own mark, so the line reads as coming from there
    (bib field: citedby_logo). Falls back to a generic quote glyph. */
 .pub-citedby-logo {
-  height: 1.15em;
+  height: 1.25em;
   width: auto;
-  vertical-align: -0.24em;
-  margin-right: 0.4em;
+  vertical-align: -0.28em;
+  margin-right: 0.45em;
 }
 
 .pub-citedby i {
@@ -230,9 +230,12 @@ body.sticky-bottom-footer {
 }
 
 .pub-citedby a {
-  color: #3c4043;
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+.pub-citedby a:hover {
   text-decoration: underline;
-  text-decoration-color: rgba(0, 0, 0, 0.3);
 }
 
 .pub-tldr-label {
