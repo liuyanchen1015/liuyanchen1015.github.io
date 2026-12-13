@@ -110,6 +110,28 @@
     margin-right: 0.35em;
 }
 
+/* A notable citation, named on the entry itself (bib fields: citedby, citedby_url).
+   Deliberately quieter than the TL;DR: a footnote, not a second box. */
+.pub-citedby {
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: #5f6368;
+    margin-top: 0.35rem;
+}
+
+.pub-citedby i {
+    color: var(--global-theme-color);
+    margin-right: 0.4em;
+    font-size: 0.72rem;
+    vertical-align: 1px;
+}
+
+.pub-citedby a {
+    color: #5f6368;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 0, 0, 0.25);
+}
+
 .pub-tldr-label {
     font-weight: 600;
     font-size: 0.8rem;

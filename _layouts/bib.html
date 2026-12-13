@@ -190,6 +190,10 @@
           <div class="pub-date">{{ entry.month | capitalize }} {{ entry.year }}</div>
           {%- endif %}
 
+          {%- if entry.citedby and entry.citedby_url %}
+          <div class="pub-citedby"><i class="fas fa-quote-left"></i>Cited in <a href="{{ entry.citedby_url }}">{{ entry.citedby }}</a>{% if entry.citedby_note %} ({{ entry.citedby_note }}){% endif %}</div>
+          {%- endif %}
+
           {%- if entry.tldr %}
           <div class="pub-tldr"><span class="pub-tldr-label">TL;DR</span>{%- if entry.tldr_logo %}<img class="pub-tldr-logo" src="{{ entry.tldr_logo | prepend: '/assets/img/icons/' | relative_url }}" alt="">{%- endif %}{{ entry.tldr }}</div>
           {%- endif %}
