@@ -115,8 +115,17 @@
 .pub-citedby {
     font-size: 0.8rem;
     line-height: 1.45;
-    color: #5f6368;
+    color: #3c4043;
     margin-top: 0.35rem;
+}
+
+/* The citing venue's own mark, so the line reads as coming from there
+   (bib field: citedby_logo). Falls back to a generic quote glyph. */
+.pub-citedby-logo {
+    height: 1.15em;
+    width: auto;
+    vertical-align: -0.24em;
+    margin-right: 0.4em;
 }
 
 .pub-citedby i {
@@ -127,9 +136,9 @@
 }
 
 .pub-citedby a {
-    color: #5f6368;
+    color: #3c4043;
     text-decoration: underline;
-    text-decoration-color: rgba(0, 0, 0, 0.25);
+    text-decoration-color: rgba(0, 0, 0, 0.3);
 }
 
 .pub-tldr-label {
