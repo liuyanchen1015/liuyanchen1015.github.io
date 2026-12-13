@@ -191,7 +191,7 @@
           {%- endif %}
 
           {%- if entry.citedby and entry.citedby_url %}
-          <div class="pub-citedby"><i class="fas fa-quote-left"></i>Cited in <a href="{{ entry.citedby_url }}">{{ entry.citedby }}</a>{% if entry.citedby_note %} ({{ entry.citedby_note }}){% endif %}</div>
+          <div class="pub-citedby"><i class="fas fa-quote-left"></i>Cited in <a href="{{ entry.citedby_url }}">{{ entry.citedby }}</a>{% if entry.citedby_note %}, {{ entry.citedby_note }}{% endif %}</div>
           {%- endif %}
 
           {%- if entry.tldr %}
