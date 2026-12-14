@@ -28,5 +28,5 @@ Previously, I obtained my Master's degree from <img src="assets/img/h.png" alt="
 <img src="assets/img/Stanford.png" alt="s" height="19px"> [Stanford NLP Group](https://nlp.stanford.edu/), collaborating with Prof.
 [Diyi Yang](https://cs.stanford.edu/~diyiy/index.html) for one year.
 
-My research interests mainly lie in `scalable alignment`, i.e., `scalable supervision` and `scalable oversight` — how to train and oversee superhuman-level AI systems — as well as `pretraining-time alignment`.
+My research interests mainly lie in `scalable alignment`, i.e., `scalable supervision` and `scalable oversight` — how to train and oversee superhuman-level AI systems — with a particular focus on `pretraining-time alignment`.
 
