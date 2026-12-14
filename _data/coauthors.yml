@@ -64,3 +64,50 @@
 #   - firstname: ["Chong", "Chong Zhang"]
 #     url: https://zita-ch.github.io/
 
+# --- Full Visibility Makes Agent Swarms Converge Prematurely (2612.10221) ---
+# The template strips the equal-contribution "*" before looking a surname up,
+# so "Cao*" and "Liu*" resolve to the plain keys below.
+
+"Cao":
+  - firstname: ["Xiaoyang", "Xiaoyang Cao"]
+    url: https://xiaoyangcao1113.github.io/
+
+"Liu":
+  - firstname: ["Yanlong", "Yanlong Liu"]
+    url: https://liuyanlong219.github.io/
+
+"Jiang":
+  - firstname: ["Xuan", "Xuan Jiang"]
+    url: https://xuan-1998.github.io/
+
+"Qu":
+  - firstname: ["Ao", "Ao Qu"]
+    url: https://quao627.github.io/
+
+"Sambara":
+  - firstname: ["Sraavya", "Sraavya Sambara"]
+    url: https://srsambara.github.io/
+
+"Tang":
+  - firstname: ["Yuhan", "Yuhan Tang"]
+    url: https://mobility.mit.edu/people/yuhan-tang-2/
+
+"Abdelhalim":
+  - firstname: ["Awad", "Awad Abdelhalim"]
+    url: https://mobility.mit.edu/people/awad-abdelhalim/
+
+"Zhao":
+  - firstname: ["Jinhua", "Jinhua Zhao"]
+    url: https://zhaojinhua.com/
+
+"Liang":
+  - firstname: ["Paul Pu", "Paul", "Paul Pu Liang"]
+    url: https://pliang279.github.io/
+
+"Bakker":
+  - firstname: ["Michiel A.", "Michiel", "Michiel A. Bakker"]
+    url: https://www.miba.dev/
+
+"Wu":
+  - firstname: ["Mian", "Mian Wu"]
+    url: https://mianwu01.github.io/

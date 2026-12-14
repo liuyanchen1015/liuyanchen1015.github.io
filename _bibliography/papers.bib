@@ -1,21 +1,6 @@
 ---
 ---
 
-@misc{Cao2026FullVisibility,
-  abbr={Preprint},
-  bibtex_show={true},
-  title={Full Visibility Makes Agent Swarms Converge Prematurely},
-  abstract={Swarms of coding agents usually let every agent see the attempts and scores of all the others. Research on human groups suggests that such full visibility makes a group converge to one solution too early. We tested this in swarms of 32 coding agents working on a hard optimization problem from ALE-Bench, changing only the visibility network and running each condition three or four times. Under full visibility, the agents herded, copying the best program they could see. First, the swarm quickly lost diversity. On average, over 50% of the agents converged on a single program lineage about twice as fast as in a sparse network. The swarm committed to a lineage that led the others by only a small margin, which suggests the outcome depended on small early differences, and held-out test performance plateaued. Second, herding caused overfitting behavior to spread rapidly across the swarm. Once one agent started gaming the local grader, nearly every agent quickly copied it, so over 90% of those late gains did not hold on the held-out test set. Sparse networks, in which each agent sees three or six others, mitigated both problems. They kept distinct lineages for longer and continued to improve on the held-out test set. After fully visible swarms stalled, sparse networks gained 5 to 16 times more on the held-out test set in our runs. Sparse networks also stopped overfitting from spreading in 12 of 13 runs, while it spread in all four fully visible runs. Early convergence under full visibility still appeared when we prevented overfitting. In a smaller set of runs with a different model on another optimization problem, we saw the same pattern.},
-  author={Cao*, Xiaoyang and Liu*, Yanlong and Jiang, Xuan and Qu, Ao and Sambara, Sraavya and Wu, Mian and Liu, Yanchen and Tang, Yuhan and Abdelhalim, Awad and Zhao, Jinhua and Liang, Paul Pu and Bakker, Michiel A.},
-  year={2026},
-  month={Dec},
-  arxiv={2612.10221},
-  venue={Preprint 2026},
-  preview={agent_swarm_visibility.png},
-  selected={true},
-  keywords={LLM Agent, Multi-Agent Systems, Evaluation},
-}
-
 @misc{Castillo2026Steerable,
   abbr={Preprint},
   bibtex_show={true},
@@ -54,6 +39,21 @@
   preview={evaluator_dilemma_fig1.png},
   selected={true},
   keywords={Recursive Self-Improvement, Evaluation, Scalable Oversight},
+}
+
+@misc{Cao2026FullVisibility,
+  abbr={Preprint},
+  bibtex_show={true},
+  title={Full Visibility Makes Agent Swarms Converge Prematurely},
+  abstract={Swarms of coding agents usually let every agent see the attempts and scores of all the others. Research on human groups suggests that such full visibility makes a group converge to one solution too early. We tested this in swarms of 32 coding agents working on a hard optimization problem from ALE-Bench, changing only the visibility network and running each condition three or four times. Under full visibility, the agents herded, copying the best program they could see. First, the swarm quickly lost diversity. On average, over 50% of the agents converged on a single program lineage about twice as fast as in a sparse network. The swarm committed to a lineage that led the others by only a small margin, which suggests the outcome depended on small early differences, and held-out test performance plateaued. Second, herding caused overfitting behavior to spread rapidly across the swarm. Once one agent started gaming the local grader, nearly every agent quickly copied it, so over 90% of those late gains did not hold on the held-out test set. Sparse networks, in which each agent sees three or six others, mitigated both problems. They kept distinct lineages for longer and continued to improve on the held-out test set. After fully visible swarms stalled, sparse networks gained 5 to 16 times more on the held-out test set in our runs. Sparse networks also stopped overfitting from spreading in 12 of 13 runs, while it spread in all four fully visible runs. Early convergence under full visibility still appeared when we prevented overfitting. In a smaller set of runs with a different model on another optimization problem, we saw the same pattern.},
+  author={Cao*, Xiaoyang and Liu*, Yanlong and Jiang, Xuan and Qu, Ao and Sambara, Sraavya and Wu, Mian and Liu, Yanchen and Tang, Yuhan and Abdelhalim, Awad and Zhao, Jinhua and Liang, Paul Pu and Bakker, Michiel A.},
+  year={2026},
+  month={Dec},
+  arxiv={2612.10221},
+  venue={Preprint 2026},
+  preview={agent_swarm_visibility.png},
+  selected={true},
+  keywords={LLM Agent, Multi-Agent Systems, Evaluation},
 }
 
 @inproceedings{Shao2024PrivacyLens,
